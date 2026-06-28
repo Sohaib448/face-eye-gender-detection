@@ -1,6 +1,6 @@
 ## Demo
 
-![Demo Screenshot](demo.png)
+![Demo Screenshot](demo.PNG)
 
 # Face, Eye & Gender Detection System
 
